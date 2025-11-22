@@ -1,8 +1,8 @@
 :host{
     display: flex;
     justify-content: center;
-   align-items: center;
-   min-height: 60vh;
+    align-items: center;
+    min-height: 60vh;
 }
 .login{
     background-color: rgb(102, 102, 163);
@@ -12,9 +12,9 @@
     margin: 0.5em;
     width: 50vh;
     div{
-        margin: 1em 0;
+        margin: 0.7em 0;
         
-       label:not(:last-of-type){
+       label{
          display: block;
          color: aliceblue;
         }
@@ -35,7 +35,8 @@
             font-size: 1em;
         }
         button[disabled]{
-            background-color: gray;
+            background-color: rgb(95, 95, 133);
+            color: aliceblue;
         }
     }
    
@@ -46,3 +47,11 @@
     color: white;
     padding: 0.5em;
 }
+
+.checkbox{
+
+    display: flex;
+    color: aliceblue;
+    flex: 1;
+}
+
