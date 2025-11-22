@@ -1,0 +1,48 @@
+:host{
+    display: flex;
+    justify-content: center;
+   align-items: center;
+   min-height: 60vh;
+}
+.login{
+    background-color: rgb(102, 102, 163);
+    border-radius: 1em;
+    box-shadow: 1em 1em 1em rgba(137, 137, 137, 0.578);
+    padding: 1.5em;
+    margin: 0.5em;
+    width: 50vh;
+    div{
+        margin: 1em 0;
+        
+       label:not(:last-of-type){
+         display: block;
+         color: aliceblue;
+        }
+ 
+        input{
+          width: 100%;
+          border-radius: 0.5em;
+          padding: 0.5em;
+          box-sizing: border-box; 
+        }
+
+        button{
+            box-sizing: border-box;
+            width: 100%;
+            padding: 0.5em;
+            border-radius: 0.5em;
+            background-color: rgb(157, 157, 252);
+            font-size: 1em;
+        }
+        button[disabled]{
+            background-color: gray;
+        }
+    }
+   
+}
+.mess{
+    border-radius: 0.5em;
+    background-color: rgb(249, 73, 73);
+    color: white;
+    padding: 0.5em;
+}
